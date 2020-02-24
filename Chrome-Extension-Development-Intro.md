@@ -1,3 +1,6 @@
+轉載，From http://blog.haoji.me/chrome-plugin-develop.html
+
+
 # 寫在前面
 
 我花了將近一個多月的時間斷斷續續寫下這篇博文，並精心寫下完整demo，所以轉載務必保留 http://blog.haoji.me/chrome-plugin-develop.html 。本文所有涉及到的大部分代碼均在這個demo裡面：https://github.com/sxei/chrome-plugin-demo ，大家可以直接下載下來運行。
